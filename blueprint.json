@@ -1,0 +1,18 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "steps": [
+    { "step": "login" },
+    {
+      "step": "installPlugin",
+      "pluginData": { "resource": "git:directory", "url": "https://github.com/arariadne/hinay-cafe", "ref": "HEAD", "path": "plugins/hinay-cafe-core" },
+      "options": { "activate": true, "targetFolderName": "hinay-cafe-core" }
+    },
+    {
+      "step": "installTheme",
+      "themeData": { "resource": "git:directory", "url": "https://github.com/arariadne/hinay-cafe", "ref": "HEAD", "path": "themes/hinay-cafe" },
+      "options": { "activate": true, "targetFolderName": "hinay-cafe" }
+    }
+  ]
+}

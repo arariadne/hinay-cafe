@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "hinay/menu",
+  "title": "Café menu",
+  "category": "widgets",
+  "icon": "coffee",
+  "description": "Menu items with live prices, for one category or all of them.",
+  "keywords": ["menu", "coffee", "prices"],
+  "textdomain": "hinay-cafe-core",
+  "attributes": {
+    "category": { "type": "string", "default": "" }
+  },
+  "supports": { "html": false, "align": ["wide", "full"] },
+  "editorScript": "file:./editor.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php"
+}
