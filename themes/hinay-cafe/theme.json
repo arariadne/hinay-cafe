@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "espresso", "name": "Espresso", "color": "#2a1a22" },
+        { "slug": "berry", "name": "Berry", "color": "#a63d5a" },
+        { "slug": "leaf-paper", "name": "Leaf paper", "color": "#eef2e8" },
+        { "slug": "banana-leaf", "name": "Banana leaf", "color": "#254236" },
+        { "slug": "pandesal", "name": "Pandesal", "color": "#f6c9a4" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        { "slug": "display", "name": "Display", "fontFamily": "Shrikhand, Georgia, serif" },
+        { "slug": "body", "name": "Body", "fontFamily": "Figtree, system-ui, sans-serif" }
+      ]
+    },
+    "layout": { "contentSize": "720px", "wideSize": "1160px" }
+  }
+}
